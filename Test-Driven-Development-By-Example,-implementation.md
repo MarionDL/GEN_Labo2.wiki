@@ -38,3 +38,4 @@ Une interface Expression encore incomplète est ajoutée, qui servira pour les c
 La classe Expression est complétée et la classe Sum, utile pour les additions, est créée. De nombreux tests apparaissent en conséquence.
 
 ## Conclusion
+Pour conclure, ce laboratoire nous a été bénéfique sur deux objectifs d'apprentissage: nous savons maintenant bien maîtriser le workflow git et avons appris une nouvelle méthode de travail pour programmer. Au début, il n'était pas très facile de s'adapter à écrire du code qui ne compilait pas du tout, puis écrire du code "sale" juste pour que notre programme compile. Cependant, nous avons bien compris le concept de la méthode TDD et les nombreux avantages qu'elle offre.
